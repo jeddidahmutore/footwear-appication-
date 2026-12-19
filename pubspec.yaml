@@ -1,5 +1,5 @@
 name: footwear_client
-description: "A new Flutter project."
+description: "Early Flutter scaffold for a footwear shop client app. Only a blank login page exists so far."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
